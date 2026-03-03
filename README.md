@@ -4,4 +4,6 @@ Kelas : C
 
 
 Tugas 2 PDW 
-<img width="360" height="443" alt="image" src="https://github.com/user-attachments/assets/eeaac0d1-1735-4cdf-8033-9cc32603d26e" />
+<img width="1405" height="656" alt="image" src="https://github.com/user-attachments/assets/da967602-7adc-4649-bf74-febb8d6058bd" />
+
+
